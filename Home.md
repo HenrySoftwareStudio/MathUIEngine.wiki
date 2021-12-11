@@ -1,5 +1,5 @@
 # **Welcome to the *MathUIEngine* wiki!**
-## Definition of words:
+## Definition of words
 | Word | Definition |
 | ----------- | ----------- |
 | Bind | Action of using an adapter |
