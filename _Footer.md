@@ -1,2 +1,2 @@
-# Welcome to MathUIEngine
-# A tool that give any program UI if they understand command-line switches
+# Welcome to MathUIEngine Wiki<br>Covers most of what you need to know about the program.
+## Doc proposal please submit using issue with label `documentation`.
